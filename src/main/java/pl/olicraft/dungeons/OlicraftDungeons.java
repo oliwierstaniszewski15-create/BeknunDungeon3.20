@@ -206,7 +206,7 @@ public final class OlicraftDungeons extends JavaPlugin implements Listener, Comm
         int slot = allocateSlot();
         if (slot < 0) { msg(p, "&cWszystkie instancje są zajęte. Spróbuj później."); return; }
         if (!charge(p, t, 100)) { occupiedSlots.remove(slot); return; }
-        World w = Bukkit.getWorld(getConfig().getString("settings.instance-world", "world"));
+   World w = Bukkit.getWorld("world_nether");
         if (w == null) { occupiedSlots.remove(slot); msg(p, "&cNie znaleziono świata instancji."); return; }
         int spacing = getConfig().getInt("settings.instance-spacing", 80);
         int cols = 6;
