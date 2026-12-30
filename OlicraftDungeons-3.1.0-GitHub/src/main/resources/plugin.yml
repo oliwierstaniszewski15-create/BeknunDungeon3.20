@@ -1,0 +1,14 @@
+name: OlicraftDungeons
+version: 3.1.0
+main: pl.olicraft.dungeons.OlicraftDungeons
+api-version: '1.21'
+author: Olicraft
+description: Lochy Olicraft z falami, bossami, portalami, zwojami i nagrodami.
+commands:
+  dungeon:
+    description: System lochow Olicraft
+    usage: /dungeon
+    aliases: [dungeons, loch]
+permissions:
+  olicraftdungeons.admin:
+    default: op
